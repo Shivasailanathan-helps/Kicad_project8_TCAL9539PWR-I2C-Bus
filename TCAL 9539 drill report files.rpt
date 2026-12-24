@@ -1,0 +1,24 @@
+Drill report for TCAL 9539.kicad_pcb
+Created on 2026-12-24T09:02:03
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'TCAL 9539-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (38 holes))
+    T2  1.000mm  0.0394"  (26 holes))
+    T3  3.200mm  0.1260"  (4 holes))
+
+    Total plated holes count 68
+
+
+Drill file 'TCAL 9539-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0

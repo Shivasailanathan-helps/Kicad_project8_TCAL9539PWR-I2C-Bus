@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TCAL 9539 IC pin") (type "KiCad") (uri "${KIPRJMOD}/TCAL 9539 IC pin.kicad_sym") (options "") (descr ""))
+)
